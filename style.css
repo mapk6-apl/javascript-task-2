@@ -6,7 +6,7 @@
 
 body {
     font-family: Arial, sans-serif;
-    background-color: #667eea;
+    background-color: #f0f0f0;
     min-height: 100vh;
     display: flex;
     justify-content: center;
@@ -41,7 +41,7 @@ h2 {
 label {
     display: block;
     margin-bottom: 8px;
-    color: #555;
+    color: #333;
     font-weight: bold;
 }
 
@@ -57,7 +57,7 @@ input[type="number"] {
 button {
     width: 100%;
     padding: 12px;
-    background-color: #667eea;
+    background-color: #007bff;
     color: white;
     border: none;
     border-radius: 5px;
@@ -108,7 +108,7 @@ button {
 #studentList li {
     padding: 10px;
     margin-bottom: 8px;
-    background: #f8f9fa;
+    background: #f9f9f9;
     border-radius: 5px;
     display: flex;
     justify-content: space-between;
@@ -116,11 +116,11 @@ button {
 }
 
 #studentList li .grade-pass {
-    color: #155724;
+    color: #28a745;
     font-weight: bold;
 }
 
 #studentList li .grade-fail {
-    color: #721c24;
+    color: #dc3545;
     font-weight: bold;
 }
